@@ -2,7 +2,7 @@
 
 This project measures how much the Sydney Metro M1 line has changed access to jobs across Greater Sydney. I built a gravity accessibility model in Python and ran it on four versions of the public transport network: one without the M1, and one for each stage of the line as it was built. Comparing them gives the accessibility gain for every SA2 in Greater Sydney at each stage.
 
-![Accessibility gain from the M1 by SA2](figures/m1_accessibility_gain.png)
+![Accessibility gain from the M1 by SA2](m1_accessibility_gain.png)
 
 ## Why accessibility?
 
