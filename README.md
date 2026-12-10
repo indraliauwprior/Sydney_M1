@@ -92,4 +92,4 @@ Python, pandas, GeoPandas, r5py, pyrosm, OSMnx, matplotlib, QGIS
 
 ## Next steps
 
-The next part of this project uses the accessibility panel to look at house prices, testing whether SA2s that gained more access to jobs saw different price growth between 2014 and 2025.
+The next part of this project uses the accessibility panel to look at [house prices](m1_house_prices.md), testing whether SA2s that gained more access to jobs saw different price growth between 2014 and 2025.
